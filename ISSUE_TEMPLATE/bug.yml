@@ -1,0 +1,26 @@
+name: Bug
+description: Something that worked, or should work, does not.
+labels: ["kind:bug"]
+body:
+  - type: input
+    id: task
+    attributes:
+      label: Task id
+      description: The plan task this bug belongs to, if any (for example TV-P1-04).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what should happen
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Logs, request ids, screenshots. Never paste secrets or personal data.

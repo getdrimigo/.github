@@ -1,0 +1,29 @@
+name: Finding
+description: A review, test, security or audit finding that needs a fix.
+labels: ["kind:finding"]
+body:
+  - type: input
+    id: task
+    attributes:
+      label: Task id or PR
+      description: The task id or pull request the finding belongs to.
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options: [Critical, High, Medium, Low]
+    validations:
+      required: true
+  - type: textarea
+    id: finding
+    attributes:
+      label: Finding
+      description: What is wrong, where (file and line), and the exact request or input that shows it.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix and the test that proves it

@@ -1,0 +1,17 @@
+name: Task question
+description: A builder is blocked or needs the lead to settle structure on a plan task. The task itself is never edited here.
+labels: ["kind:question"]
+body:
+  - type: input
+    id: task
+    attributes:
+      label: Task id
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What is unclear or in conflict, and what you would do by default.
+    validations:
+      required: true
